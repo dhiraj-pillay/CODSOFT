@@ -1,5 +1,5 @@
 
-package number.game;
+package numbergame;
 import java.util.Random;
 import java.util.Scanner;
  
